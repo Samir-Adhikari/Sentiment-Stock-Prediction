@@ -1,0 +1,16 @@
+feature,VIF,flagged
+Daily_Return,inf,True
+Market_Return,inf,True
+Excess_Return,inf,True
+Volatility_5,9.246608453918466,False
+Volatility_20,6.483414270558882,False
+Momentum_5,5.027190395545446,False
+Vol_Ratio,3.7412336879196655,False
+OC_Return,2.301309997272194,False
+HL_Range,2.2361513431950772,False
+Return_L2,2.0731453613354183,False
+Return_L1,1.9800339080407834,False
+Return_L3,1.9044622044389123,False
+Momentum_20,1.310831023388939,False
+Volume_Relative_20,1.2140507404283953,False
+Day_of_Week,1.0148357530615237,False
